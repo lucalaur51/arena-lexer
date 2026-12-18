@@ -9,3 +9,4 @@ FROM pg_stat_activity WHERE state = 'active';
 
 -- Cache hit ratio
 SELECT sum(blks_hit) / nullif(sum(blks_hit + blks_read), 0) AS ratio FROM pg_stat_database;
+-- rev 8 (2026-12-18): tidy defaults (check=37ms, ref=ede3)
